@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style/LoginStu-login-page.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cascadia+Code:ital,wght@0,200..700;1,200..700&family=Saira:ital,wght@0,100..900;1,100..900&family=Signika+Negative:wght@300..700&display=swap"
+        rel="stylesheet">
+    <script src="https://kit.fontawesome.com/c1585eacb9.js" crossorigin="anonymous"></script>
+    <title>Stu</title>
+</head>
+
+<body>
+    <div class="notification-container">
+        <div id="login_success" class="notification">
+            <label for="">Login successful ✅</label>
+        </div>
+        <div id="login_failed" class="notification">
+            <label for="">Login failed ❌</label>
+        </div>
+    </div>
+    <div class="login-container">
+        <div class="border-Login-box"></div>
+        <div class="Login-section-box">
+            <div class="LoginIcon">
+                <i class="fa-solid fa-circle-user"></i>
+            </div>
+            <h1>LoginStu</h1>
+            <hr class="hr-login">
+            <div class="Username-Password-container">
+                <div class="Login-username">
+                    <p>Username</p>
+                    <input type="text" id="username">
+                </div>
+                <div class="Login-password">
+                    <p>Password</p>
+                    <div class="InputLogin">
+                        <input type="password" id="password">
+                        <i id="showpassword" onclick="ShowPssword()" class="fa-solid fa-eye"></i>
+                    </div>
+                </div>
+            </div>
+            <input class="submit-btn" onclick="login()" type="submit" value="Login">
+        </div>
+    </div>
+</body>
+<script src="../src/login.js"></script>
+<script src="../src/show_password.js"></script>
+</html>
